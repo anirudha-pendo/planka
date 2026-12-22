@@ -83,6 +83,7 @@ const Filters = React.memo(() => {
       ref={handleSearchFieldRef}
       value={search}
       placeholder={t('common.searchProjects')}
+      aria-label={t('common.searchProjects')}
       maxLength={128}
       icon={
         isSearchActive ? <Icon link name="cancel" onClick={handleCancelSearchClick} /> : 'search'
